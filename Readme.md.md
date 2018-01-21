@@ -1,5 +1,4 @@
-## Waiting for you Generator
-#### Style Transfer with Mask-CycleGAN
+## Waiting for you Generator (Style Transfer with Mask-CycleGAN)
 
 Motivation
 ---
