@@ -1,2 +1,10 @@
 ## Waiting for you Generator
 #### Style Transfer with Mask-CycleGAN
+
+Motivation
+---
+In 18th January 2018, the famous singer Jay-Chou released the new song - waiting for you. In the MV of this song, the love story is described by the smooth screen. Moreover, the actual site he filming this video is National Taiwan Normal University which differ from my school.     
+
+Abstraction
+---
+In the video of the song, there're some text covering the screen. In this project, the mask cycle generative adversarial network (Mask-CycleGAN) structure is purposed to solve this problem. Not only using usual cycleGAN to do the style transfer, but also adopting a mask to shield the influence of these texts.     
