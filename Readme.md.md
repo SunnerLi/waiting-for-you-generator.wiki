@@ -18,3 +18,13 @@ Environment
 OS: Ubuntu 16.04     
 Dataset: MSCOCO 2014 (real space) and the shot of waiting for you MV (waiting space)    
 
+Usage
+---
+You should download the dataset by yourself:
+```
+# Prepare training data for real space
+$ wget https://images.cocodataset.org/zips/train2014.zip && unzip train2014.zip
+
+# Prepare training data for waiting space
+$ python split.py
+```
