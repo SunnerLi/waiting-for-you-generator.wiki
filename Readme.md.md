@@ -27,4 +27,13 @@ $ wget https://images.cocodataset.org/zips/train2014.zip && unzip train2014.zip
 
 # Prepare training data for waiting space
 $ python split.py
+
+# Training
+$ python train.py
+
+# Transfer the photo
+$ python photo_transfer.py --input your_love_image.png --output haha.png
+
+# Transfer the video
+$ python video_transfer.py --input your_love_video.mp4 --model mask_cycleGAN_model --output result.mp4
 ```
