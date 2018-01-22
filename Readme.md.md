@@ -12,3 +12,9 @@ In 18th January 2018, the famous singer Jay-Chou released the new song - waiting
 Abstraction
 ---
 In the video of the song, there're some text covering the screen. In this project, the mask cycle generative adversarial network (Mask-CycleGAN) structure is purposed to solve this problem. Not only using usual cycleGAN to do the style transfer, but also adopting a mask to shield the influence of these texts. By using our model, you can create your own waiting for you video, and invest the unique touching for your own!!!      
+
+Environment
+---
+OS: Ubuntu 16.04     
+Dataset: MSCOCO 2014 (real space) and the shot of waiting for you MV (waiting space)    
+
