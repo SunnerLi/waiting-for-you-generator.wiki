@@ -59,3 +59,22 @@ batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Comp
     sunnertransforms.Transpose(sunnertransforms.BCHW2BHWC),
 ]))
 ```
+
+Notice
+---
+* This package provides two backend image processing library working: opencv and skimage. Since the opencv can show the continuous image easily, the default library we use is opencv. On the contrary, the installation of opencv is tedious. You can choose skimage to become the backend library while it can be easily installed. 
+```
+dataset = sunData.ImageDataset(
+    root_list = ['./train2014'],
+    use_cv = False,
+    transform = transforms.Compose([
+        suntransforms.Rescale((160, 320), use_cv = False),
+        suntransforms.ToTensor(),
+    ]) 
+)
+```
+However, you should change the channel order before you print the image:
+```
+batch_img = cv2.cvtColor(batch_img, cv2.COLOR_RGB2BGR)
+cv2.imshow('show_window', batch_img)
+```
