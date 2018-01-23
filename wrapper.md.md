@@ -78,3 +78,6 @@ However, you should change the channel order before you print the image:
 batch_img = cv2.cvtColor(batch_img, cv2.COLOR_RGB2BGR)
 cv2.imshow('show_window', batch_img)
 ```
+
+         
+* `tensor2Numpy` is function, and it just deals with single batch image. The detailed usage can be referred in example script.    
