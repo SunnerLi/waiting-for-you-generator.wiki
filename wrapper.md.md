@@ -5,6 +5,7 @@
 [![Packagist](https://img.shields.io/badge/Torchvision-0.2.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 [![Packagist](https://img.shields.io/badge/OpenCV-3.1.0-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/skImage-0.13.1-green.svg)]()
 
 Motivation
 ---
