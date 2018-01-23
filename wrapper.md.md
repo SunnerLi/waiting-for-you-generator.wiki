@@ -11,6 +11,12 @@ Motivation
 ---
 In pytorch, the common dataset can be load in an easy way. It also provides the `TensorDataset` to form the dataset. However, if we want to custom our unique image folder, or we want to load the muultiple image, the original methods cannot complete this work. In this package, you can load multiple images in an easy way!    
 
+Install
+---
+1. download `torchvision_sunner` folder
+2. put it in your current folder
+3. import library and done!
+
 Usage
 ---
 Import library first
@@ -60,11 +66,7 @@ batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Comp
 ]))
 ```
 
-Install
----
-1. download `torchvision_sunner` folder
-2. put it in your current folder
-3. import library and done!
+
 
 
 Notice
