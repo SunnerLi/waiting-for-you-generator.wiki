@@ -13,5 +13,13 @@ Usage
 ---
 Form dataset:
 ```python
-df
+# Load single image folder
+dataset = sunnerData.ImageDataset(
+    root_list = ['./train2014', 'wait'],
+)
+
+# Load multiple image folder
+dataset = sunnerData.ImageDataset(
+    root_list = ['./train2014'],
+)
 ```
