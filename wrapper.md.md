@@ -23,3 +23,16 @@ dataset = sunnerData.ImageDataset(
     root_list = ['./train2014'],
 )
 ```
+
+Extra transpose method
+```python
+dataset = sunnerData.ImageDataset(
+    root_list = ['./train2014', 'wait'],
+    transform = transforms.Compose([
+        sunnertransforms.Rescale((160, 320)),
+        sunnertransforms.ToTensor(),
+        sunnertransforms.Transpose(sunnertransforms.BHWC2BCHW),
+        sunnertransforms.Normalize([127., 127., 127.], [127., 127., 127.])
+    ]) 
+)
+```
