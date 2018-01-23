@@ -11,6 +11,12 @@ In pytorch, the common dataset can be load in an easy way. It also provides the 
 
 Usage
 ---
+Import library first
+```python
+import torchvision_sunner.transforms as sunnertransforms
+import torchvision_sunner.data as sunnerData
+```
+
 Form dataset:
 ```python
 # Load single image folder
