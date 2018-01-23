@@ -31,6 +31,8 @@ dataset = sunnerData.ImageDataset(
     transform = transforms.Compose([
         sunnertransforms.Rescale((160, 320)),
         sunnertransforms.ToTensor(),
+
+        # BHWC -> BCHW
         sunnertransforms.Transpose(sunnertransforms.BHWC2BCHW),
         sunnertransforms.Normalize([127., 127., 127.], [127., 127., 127.])
     ]) 
