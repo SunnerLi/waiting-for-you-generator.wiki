@@ -65,7 +65,7 @@ Install
 1. download `torchvision_sunner` folder
 2. put it in your current folder
 3. import library and done!
-*  This project doesn't provides PyPI installation approach.    
+
 
 Notice
 ---
@@ -88,3 +88,4 @@ cv2.imshow('show_window', batch_img)
 
          
 * `tensor2Numpy` is function, and it just deals with single batch image. The detailed usage can be referred in example script.    
+*  This project doesn't provides PyPI installation approach.    
