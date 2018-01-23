@@ -45,6 +45,11 @@ dataset = sunnerData.ImageDataset(
 )
 ```
 
+The wrapper of usual `Dataloader`, but it can know the whole number of batch!
+```python
+loader = sunnerData.ImageLoader(dataset, batch_size=32, shuffle=False, num_workers = 2)
+```
+
 Transfer the tensor into numpy, and it's similar to the usage of `ImageDataset`!
 ```python
 batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Compose([
