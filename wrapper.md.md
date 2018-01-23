@@ -60,6 +60,13 @@ batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Comp
 ]))
 ```
 
+Install
+---
+1. download `torchvision_sunner` folder
+2. put it in your current folder
+3. import library and done!
+*  This project doesn't provides PyPI installation approach.    
+
 Notice
 ---
 * This package provides two backend image processing library working: opencv and skimage. Since the opencv can show the continuous image easily, the default library we use is opencv. On the contrary, the installation of opencv is tedious. You can choose skimage to become the backend library while it can be easily installed. 
