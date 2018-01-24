@@ -44,13 +44,17 @@ $ python train.py
 $ python photo_transfer.py --input ./img/nctu_sport_field.png --model ./model_mask_cycleGAN/ --output ./img/result.png
 
 # Transfer the video
-$ python video_transfer.py --input your_love_video.mp4 --model model_mask_cycleGAN --output result.mp4
+$ python video_transfer.py --input waiting_for_you.mp4 --model ./model_mask_cycleGAN/ --output result.mp4
 ```
 
 Result
 ---
 ![](https://raw.githubusercontent.com/SunnerLi/waiting-for-you-generator/master/img/article/loss_merge.png?token=AK99RwEToXKHPcOQTPCGVTmVHP8_Bg91ks5acXBRwA%3D%3D)
 The above image shows the loss curve. As you can see, both idea can converge at the end. You can refer to the report article to get the detail of my result.    
+
+Notice
+---
+Even pytorch can accept the arbitrary size of input image, the padding of convolution is rigid. It's recommend to resize as the time of (160 * 320), or some padding issue will raise.     
 
 Reference
 ---
