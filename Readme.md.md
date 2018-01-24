@@ -41,7 +41,7 @@ $ python split.py
 $ python train.py
 
 # Transfer the photo
-$ python photo_transfer.py --input your_love_image.png --output haha.png
+$ python photo_transfer.py --input ./img/nctu_sport_field.png --model ./model_mask_cycleGAN/ --output ./img/result.png
 
 # Transfer the video
 $ python video_transfer.py --input your_love_video.mp4 --model model_mask_cycleGAN --output result.mp4
