@@ -20,7 +20,7 @@ In the video of the song, there're some text covering the screen. In this projec
 
 Cycle Structure
 ---
-ssssss    
+![](https://raw.githubusercontent.com/SunnerLi/waiting-for-you-generator/master/img/article/cycle3.png?token=AK99R1l-LiJeIldqkd30pX0eQ_tsiW9tks5acXd8wA%3D%3D)    
 
 Environment
 ---
