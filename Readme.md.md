@@ -54,6 +54,6 @@ The above image shows the loss curve. As you can see, both idea can converge at 
 
 Reference
 ---
-[1] Leon A. Gatys, Alexander S. Ecker, and Matthias Bethge, “Image Style Transfer Using Convolutional Neural Networks,” In 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Las Vegas, Nevada, USA, 27–30 June, 2016, pp. 2414–2423.    
+[1] Leon A. Gatys, Alexander S. Ecker, and Matthias Bethge, “Image Style Transfer Using Convolutional Neural Networks,” _In 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)_, Las Vegas, Nevada, USA, 27–30 June, 2016, pp. 2414–2423.    
 
-[2] Jun-Yan Zhu, Taesung Park, Phillip Isola, and Alexei A. Efros, “Unpaired Image-to-Image Translation using CycleConsistent Adversarial Networks,” In International Conference on Computer Vision (ICCV), Venice, Italy, 22- 29, October, 2017, pp. 2223–2232.
+[2] Jun-Yan Zhu, Taesung Park, Phillip Isola, and Alexei A. Efros, “Unpaired Image-to-Image Translation using CycleConsistent Adversarial Networks,” _In International Conference on Computer Vision (ICCV)_, Venice, Italy, 22- 29, October, 2017, pp. 2223–2232.
