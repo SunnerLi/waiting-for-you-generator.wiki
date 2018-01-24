@@ -16,7 +16,7 @@ Contribution
 
 Abstraction
 ---
-In the video of the song, there're some text covering the screen. In this project, the mask cycle generative adversarial network (Mask-CycleGAN) structure is purposed to solve this problem. Not only using usual cycleGAN to do the style transfer, but also adopting a mask to shield the influence of these texts. By using our model, you can create your own waiting for you video, and invest the unique touching for your own!!!      
+For style transfer problem, there're pure-CNN based[1] method and GAN based[2] methods. However, in the video of this song, there're some text covering the screen. In this project, the mask cycle generative adversarial network (Mask-CycleGAN) structure is purposed to solve this problem which is revised from the usual CycleGAN[2]. Not only using usual CycleGAN to do the style transfer, but also adopting a mask to shield the influence of these texts. By using our model, you can create your own waiting for you video, and invest the unique touching for your own!!!      
 
 Cycle Structure
 ---
