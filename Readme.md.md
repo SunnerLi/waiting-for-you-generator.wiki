@@ -3,11 +3,16 @@
 [![Packagist](https://img.shields.io/badge/Torchvision-0.2.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
-![](https://raw.githubusercontent.com/SunnerLi/wait/master/img/9_3500.png?token=AK99R-ajGbmgq_cyLV0jcCccZ3ON9y2yks5acCgMwA%3D%3D)
+![](https://raw.githubusercontent.com/SunnerLi/waiting-for-you-generator/master/img/usual_cycleGAN_result/9_3500.png?token=AK99R3VAW0xMvrh7HeGB41M7zIomwRtEks5acW9dwA%3D%3D)
 
 Motivation
 ---
 In 18th January 2018, the famous singer Jay-Chou released the new song - waiting for you. In the MV of this song, the love story is described by the smooth screen. Moreover, the actual site he filming this video is National Taiwan Normal University which differ from my school.     
+
+Contribution
+---
+1. use cycleGAN and mask-cycleGAN to transfer the image and video into waiting-for-you image space
+2. provide `ImageDataset` and `ImageLoader` which is more flexible to the multiple image folder.    
 
 Abstraction
 ---
