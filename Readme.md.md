@@ -51,3 +51,9 @@ Result
 ---
 ![](https://raw.githubusercontent.com/SunnerLi/waiting-for-you-generator/master/img/article/loss_merge.png?token=AK99RwEToXKHPcOQTPCGVTmVHP8_Bg91ks5acXBRwA%3D%3D)
 The above image shows the loss curve. As you can see, both idea can converge at the end. You can refer to the report article to get the detail of my result.    
+
+Reference
+---
+[1] Leon A. Gatys, Alexander S. Ecker, and Matthias Bethge, “Image Style Transfer Using Convolutional Neural Networks,” In 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Las Vegas, Nevada, USA, 27–30 June, 2016, pp. 2414–2423.    
+
+[2] Jun-Yan Zhu, Taesung Park, Phillip Isola, and Alexei A. Efros, “Unpaired Image-to-Image Translation using CycleConsistent Adversarial Networks,” In International Conference on Computer Vision (ICCV), Venice, Italy, 22- 29, October, 2017, pp. 2223–2232.
