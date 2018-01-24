@@ -18,6 +18,10 @@ Abstraction
 ---
 In the video of the song, there're some text covering the screen. In this project, the mask cycle generative adversarial network (Mask-CycleGAN) structure is purposed to solve this problem. Not only using usual cycleGAN to do the style transfer, but also adopting a mask to shield the influence of these texts. By using our model, you can create your own waiting for you video, and invest the unique touching for your own!!!      
 
+Cycle Structure
+---
+ssssss    
+
 Environment
 ---
 OS: Ubuntu 16.04     
@@ -40,5 +44,10 @@ $ python train.py
 $ python photo_transfer.py --input your_love_image.png --output haha.png
 
 # Transfer the video
-$ python video_transfer.py --input your_love_video.mp4 --model mask_cycleGAN_model --output result.mp4
+$ python video_transfer.py --input your_love_video.mp4 --model model_mask_cycleGAN --output result.mp4
 ```
+
+Result
+---
+![](https://raw.githubusercontent.com/SunnerLi/waiting-for-you-generator/master/img/article/loss_merge.png?token=AK99RwEToXKHPcOQTPCGVTmVHP8_Bg91ks5acXBRwA%3D%3D)
+The above image shows the loss curve. As you can see, both idea can converge at the end. You can refer to the report article to get the detail of my result.    
