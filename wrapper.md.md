@@ -87,7 +87,7 @@ Notice
 * This package provides two backend image processing library working: opencv and skimage. Since the opencv can show the continuous image easily, the default library we use is opencv. On the contrary, the installation of opencv is tedious. You can choose skimage to become the backend library while it can be easily installed. 
 ```python
 dataset = sunData.ImageDataset(
-    root_list = ['./train2014'],
+    root_list = ['./waiting_for_you_dataset/real_world'],
     use_cv = False,                                          # Revised here
     transform = transforms.Compose([
         suntransforms.Rescale((160, 320), use_cv = False),   # Revised here too
