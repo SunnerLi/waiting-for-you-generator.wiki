@@ -59,9 +59,12 @@ dataset = sunnerData.ImageDataset(
 ```
 
 The Z normalization is also supported in default! Just don't give any parameter.
-```
+```python
 # Assume the range of original distribution is [0, 255]
-sunnertransforms.Normalize([127., 127., 127.], [127., 127., 127.])   # The range will squeeze in [-1.007, 1.007]
+sunnertransforms.Normalize(     # The range will squeeze in [-1.007, 1.007]
+          [127., 127., 127.], [127., 127., 127.]
+)   
+sunnertransforms.Normalize()    # The range will squeeze in [-1, 1]
 ```
 
 The wrapper of usual `Dataloader`, but it can know the whole number of batch!
