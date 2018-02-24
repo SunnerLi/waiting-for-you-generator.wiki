@@ -34,19 +34,19 @@ Form dataset:
 ```python
 # Load single image folder
 dataset = sunnerData.ImageDataset(
-    root_list = ['./train2014', 'wait'],
+    root_list = ['./waiting_for_you_dataset/real_world'],
 )
 
 # Load multiple image folder
 dataset = sunnerData.ImageDataset(
-    root_list = ['./train2014'],
+    root_list = ['./waiting_for_you_dataset/real_world', './waiting_for_you_dataset/wait'],
 )
 ```
 
 Extra transpose method
 ```python
 dataset = sunnerData.ImageDataset(
-    root_list = ['./train2014', 'wait'],
+    root_list = ['./waiting_for_you_dataset/real_world', './waiting_for_you_dataset/wait'],
     transform = transforms.Compose([
         sunnertransforms.Rescale((160, 320)),
         sunnertransforms.ToTensor(),
@@ -56,6 +56,12 @@ dataset = sunnerData.ImageDataset(
         sunnertransforms.Normalize([127., 127., 127.], [127., 127., 127.])
     ]) 
 )
+```
+
+The Z normalization is also supported in default! Just don't give any parameter.
+```
+# Assume the range of original distribution is [0, 255]
+sunnertransforms.Normalize([127., 127., 127.], [127., 127., 127.])   # The range will squeeze in [-1.007, 1.007]
 ```
 
 The wrapper of usual `Dataloader`, but it can know the whole number of batch!
