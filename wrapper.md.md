@@ -17,9 +17,13 @@ Install
 2. put it in your current folder
 3. import library and done!
 
+Dataset
+---
+The examples will use waiting-for-you dataset as example. You can find the dataset [here](https://www.dropbox.com/s/cbuwbrehgglebhp/waiting_for_you_dataset.zip?dl=0). Download and extract it before you run the example. You can use your own data too! Just give the path of the folder, the module will load the image automatically!         
+
+
 Usage
 ---
-The examples will use waiting-for-you dataset as example. You can find the dataset [here](https://www.dropbox.com/s/cbuwbrehgglebhp/waiting_for_you_dataset.zip?dl=0). Download and extract it before you run the example.     
 Import library first
 ```python
 import torchvision_sunner.transforms as sunnertransforms
