@@ -80,9 +80,7 @@ batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Comp
     sunnertransforms.Transpose(sunnertransforms.BCHW2BHWC),
 ]))
 ```
-
-
-
+You can check example3 to see the detail usage of normalization without parameters.    
 
 Notice
 ---
