@@ -16,3 +16,15 @@ In order to increase the shared semantic between different modality, this brance
 Usage
 ---
 The dataset is located in Dropbox platform (url: `https://www.dropbox.com/s/cbuwbrehgglebhp/waiting_for_you_dataset.zip?dl=0`). As the result, you should download the file before you start to train.
+
+**Another point you should notice!** The parameter of transfer is changed. You can refer the following example:
+```
+# Training
+$ python train.py
+
+# Transfer the photo
+$ python photo_transfer.py --input ./img/nctu_sport_field.png --model ./mask_cycleGAN_output/ --output result.png
+
+# Transfer the video
+$ python video_transfer.py --input waiting_for_you.mp4 --model ./mask_cycleGAN_output/ --output result.mp4
+```
