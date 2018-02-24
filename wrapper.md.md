@@ -76,6 +76,7 @@ Transfer the tensor into numpy, and it's similar to the usage of `ImageDataset`!
 ```python
 batch_img = sunnertransforms.tensor2Numpy(batch_img, transform = transforms.Compose([
     sunnertransforms.UnNormalize([127., 127., 127.], [127., 127., 127.]),
+    sunnertransforms.UnNormalize(),     # usual unnormalization
     sunnertransforms.Transpose(sunnertransforms.BCHW2BHWC),
 ]))
 ```
