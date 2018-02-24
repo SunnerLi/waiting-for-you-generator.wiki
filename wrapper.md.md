@@ -75,9 +75,9 @@ Notice
 ```python
 dataset = sunData.ImageDataset(
     root_list = ['./train2014'],
-    use_cv = False,
+    use_cv = False,                                          # Revised here
     transform = transforms.Compose([
-        suntransforms.Rescale((160, 320), use_cv = False),
+        suntransforms.Rescale((160, 320), use_cv = False),   # Revised here too
         suntransforms.ToTensor(),
     ]) 
 )
