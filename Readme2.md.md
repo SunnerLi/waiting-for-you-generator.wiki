@@ -9,5 +9,6 @@ This is the another version of waiting for you generator. The branch use origina
 
 Dataset
 ---
-There are two modalities in the dataset:
+In order to increase the shared semantic between different modality, this brance use our-collected dataset without MSCOCO dataset. There are two modalities in the dataset:    
 * Real world modality: We capture the scan from two real-cover video. Additionally, the screen with much low brightness would be ignored in this image domain. [[link1](https://www.youtube.com/watch?v=HS-giu1EvWc)][[link2](https://www.youtube.com/watch?v=5aGRw0_gSxY)]    
+* Waiting-for-you modality: We record the scan from the two MV that Jay chou released. In the second version, the screen with snow background would be ignored since it's in the real world modality.     
