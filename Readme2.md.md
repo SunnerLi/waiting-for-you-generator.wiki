@@ -3,6 +3,8 @@
 [![Packagist](https://img.shields.io/badge/Torchvision-0.2.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
+![](https://github.com/SunnerLi/waiting-for-you-generator/blob/original_structure/img/usual_cycleGAN_result/result.png)
+
 Abstract
 ---
 This is the another version of waiting for you generator. The branch use original structure to enhance the render performance. The structure of generator is ResNet-6, and the normalization technique is instance normalization. Most of the important, this branch adopt original GAN loss as the cost function.     
@@ -28,3 +30,9 @@ $ python photo_transfer.py --input ./img/nctu_sport_field.png --model ./mask_cyc
 # Transfer the video
 $ python video_transfer.py --input waiting_for_you.mp4 --model ./mask_cycleGAN_output/ --output result.mp4
 ```
+
+# Render Result
+---
+The top picture has shown the result of usual CycleGAN, and the following shows the render result of Mask-CycleGAN:
+
+![](https://github.com/SunnerLi/waiting-for-you-generator/blob/original_structure/img/mask_cycleGAN_result/result.png)
