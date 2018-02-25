@@ -31,7 +31,7 @@ $ python photo_transfer.py --input ./img/nctu_sport_field.png --model ./mask_cyc
 $ python video_transfer.py --input waiting_for_you.mp4 --model ./mask_cycleGAN_output/ --output result.mp4
 ```
 
-# Render Result
+Render Result
 ---
 The top picture has shown the result of usual CycleGAN, and the following shows the render result of Mask-CycleGAN:
 
