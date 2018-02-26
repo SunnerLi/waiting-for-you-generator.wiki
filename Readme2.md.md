@@ -39,4 +39,4 @@ The top picture has shown the result of usual CycleGAN, and the following shows 
 
 We also adopt least square loss and train again! The following image shows the result of LS loss:
 
-![](https://github.com/SunnerLi/waiting-for-you-generator/blob/original_structure/img/mask_cycleGAN_result/ls_result.png)
+![](https://github.com/SunnerLi/waiting-for-you-generator/blob/original_structure/img/mask_cycleGAN_result/ls_.png)
